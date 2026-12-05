@@ -53,6 +53,8 @@ This reduced ambiguity and created a clear handoff boundary between business log
 
 ## Example 2 — Workflow Automation with n8n
 
+**Public technical artifact:** [AI Quote Reliability Case Study](https://github.com/nassaj2011/n8n-ai-quote-reliability-case-study). This HVAC quotation prototype separates French free-text LLM extraction from exact catalog matching, explicit validation and deterministic pricing. The case study includes workflow illustrations and missing-product failure examples; it does not claim a paid client deployment.
+
 For business-process automation opportunities, I have used **n8n** to design workflows around APIs, webhooks, structured data, and AI-assisted processing.
 
 Typical workflow patterns include:

@@ -1,109 +1,57 @@
-# Product, AI Automation & Technical Implementation Portfolio
+# Seyed Naser Sajjadi
 
-Selected case studies from my work in digital product delivery, AI-enabled automation, technical implementation, operations, and innovation management.
+**AI Product Builder · Automation & MCP Integration · Product Management**
 
-I combine more than a decade of business-incubation, operations, and innovation-management experience with hands-on delivery across production-oriented web products, workflow automation, AI integrations, API/data pipelines, testing, pilot operations, and reliability-focused implementation.
+I turn business and operational problems into working digital products, combining 16+ years of innovation and entrepreneurship management with independent, hands-on AI-assisted software delivery in 2026.
 
-My strongest work sits at the intersection of **business process + product delivery + technical implementation**: translating an operating problem into an explicit workflow, validating edge cases, coordinating implementation, and moving the system toward controlled real-world use.
+[LinkedIn](https://www.linkedin.com/in/seyed-naser-sajjadi) · [GitHub](https://github.com/nassaj2011) · [Contact](mailto:naser.sajady@gmail.com)
 
-## Focus Areas
+**Available for remote, part-time and project-based collaboration.**
 
-- AI Automation & Workflow Reliability
-- Technical Implementation & API Integration
-- AI Product Operations
-- Digital Product Delivery
-- Product & Technical Operations
-- Data / Monitoring Automation
-- Pilot Design, QA & Operational Stabilization
-- Business Process Automation
+## Featured projects
 
-## Selected Case Studies
+| Product | What it demonstrates | Evidence |
+| --- | --- | --- |
+| **Meydano — Intelligent Sports Venue Management & Business Intelligence** | Full-stack product delivery, venue operations, scheduling, payments, customer analytics and emerging evidence-based decision support | [Product](https://meydano.ir) · [Case study](case-studies/meydano.md) |
+| **Personal Commander — MCP & AI Agent Integration** | Controlled workspace access, tool integration, local development automation and agent reliability | [Case study](case-studies/personal-commander.md) · Private prototype |
+| **Pechva — AI Podcast Production SaaS** | Multi-provider AI integration, human-approved scripts, asynchronous audio generation and cost-aware reliability | [Product](https://pechva.ir) · [Case study and UI captures](case-studies/podcaster-studio.md) |
+| **AI Quote Automation — n8n** | API/webhook workflows, structured LLM extraction, deterministic catalog validation and pricing | [Public technical artifact](https://github.com/nassaj2011/n8n-ai-quote-reliability-case-study) · [Case study](case-studies/AI-automation.md) |
+| **HesabMan — Personal Finance Automation** | Android application, transaction review, duplicate controls and two-way data synchronization development | [Case study](case-studies/hesabman.md) · Private development |
 
-### Meydano — Sports Booking & Venue Operations Platform
-A production-oriented sports booking and venue-operations platform covering scheduling, reservations, payments, wallet/refund flows, notifications, role-based operations, testing, release controls, and pilot rollout.
+## Other selected projects
 
-**My role:** Product development, business analysis, workflow design, testing strategy, deployment coordination, pilot design, and operational stabilization.
+| Area | Project | Scope |
+| --- | --- | --- |
+| Enterprise operations | [SAMAP](case-studies/SAMAP.md) | Construction workflows, permissions, project reporting and pilot stabilization |
+| Generative AI | [AI Photo Template Platform](case-studies/ai-photo-template-platform.md) | Durable image-generation jobs, provider adapters, payment and recovery controls |
+| Messaging integrations | [FrameGard Bot](case-studies/framegard-bot.md) | Telegram image editing, webhooks, Redis state and configurable credits |
+| Mobile & gaming | [CityLeague Social](case-studies/cityleague.md) | City-based social gaming, multiplayer rules and administration; development prototype |
+| TravelTech | [TabasTravel](case-studies/tabas-travel.md) | Configurable travel packages and quote-management MVP |
+| Market intelligence | [Trade Radar IR](case-studies/trade-radar.md) | Authorized-source collection, normalization and opportunity deduplication |
+| Data automation | [Market Channel Engine](case-studies/market-channel-engine.md) | Scheduled monitoring, provider failover and controlled publishing |
+| Research pipelines | [Crypto Early Signal Lab](case-studies/crypto-early-signal-lab.md) | Research-only data collection, validation, alerting and forward evaluation |
+| Monitoring | [Nobitex Monitor](case-studies/nobitex-monitor.md) | Read-only scheduled data collection and conditional notifications |
 
-[View Case Study](case-studies/meydano.md)
+## How I can contribute
 
-### SAMAP — Enterprise Project & Workflow Platform
-A Persian/RTL enterprise project-operations system for construction and industrial teams, with project roles, delay/event workflows, document management, notifications, permissions, and pilot deployment.
+- **AI product development:** turn a brief into a scoped MVP, with clear business rules, acceptance criteria and a practical release path.
+- **Workflow automation & integrations:** n8n, APIs, webhooks, structured data, AI processing, error handling and documentation.
+- **MCP & agent tooling:** controlled tool access, execution workflows, recovery design and human oversight.
+- **Product management & technical operations:** discovery, prioritization, commercialization, delivery validation and operational improvement.
+- **Software troubleshooting:** diagnose failures using logs, reproducible tests and independent checks rather than relying on agent reports.
 
-**My role:** Product design, process analysis, technical delivery coordination, stabilization, security/reliability review, and pilot operations.
+## Technology and working method
 
-[View Case Study](case-studies/SAMAP.md)
+Applied tools include Next.js, JavaScript/TypeScript, Node.js, Python, REST APIs, JSON, webhooks, PostgreSQL, SQLite, Redis, n8n, GitHub, Docker, cloud deployment tooling, LLM/TTS providers and MCP. My implementation workflow uses AI coding agents under human direction, with explicit acceptance criteria, version control, regression tests and documented release checks.
 
-### Podcaster Studio — Persian-First AI Podcast Creation Platform
-An independent AI-powered podcast studio combining an RTL five-stage creation flow, evidence-aware script writing, one/two-speaker narration, human review, and reliability-focused audio generation.
+I lead product requirements, architecture decisions, implementation direction, testing and acceptance. I do not claim that 16 years of management experience equals 16 years of software engineering, or that every prototype is production-ready.
 
-**My role:** Product and UX direction, AI workflow design, technical implementation coordination, provider/reliability QA, audio quality review, and controlled pilot planning.
+## Professional background
 
-**Status:** Private development; local and limited Free Tier validation. No public launch or active checkout claimed.
+Business incubation and innovation management since 2010; Business Incubator Manager since September 2013. Supported 40+ startup and technology teams over my career. Master's degree in Entrepreneurship Management (2012); bachelor's degree in English Language and Literature (2008).
 
-[View Case Study](case-studies/podcaster-studio.md)
+## Evidence and privacy
 
-### AI Photo Template Platform — AI Product, Payments & Durable Generation
-A template-first AI image product with private media, durable generation workers, AI-provider adapters, payment verification, recovery paths, admin QA, and controlled launch gates.
+Public case studies are sanitized. Product URLs, prototypes, local tests, pilots and verified production evidence are distinguished throughout. Some implementations are private and can be discussed or demonstrated where appropriate. Credentials, customer data, internal endpoints and proprietary source code are not published.
 
-**My role:** Product definition, workflow/state design, implementation coordination, provider/payment reliability, failure-mode validation, and pilot-readiness controls.
-
-[View Case Study](case-studies/ai-photo-template-platform.md)
-
-### AI Automation & Workflow Reliability
-Practical automation patterns combining n8n, APIs/webhooks, structured data, deterministic validation, failure handling, and AI-assisted processing.
-
-A public technical artifact is also available: **[n8n AI Quote Reliability Case Study](https://github.com/nassaj2011/n8n-ai-quote-reliability-case-study)** — an HVAC/RFQ quoting workflow that separates LLM extraction from exact catalog matching, deterministic validation, and pricing.
-
-[View Portfolio Case Study](case-studies/AI-automation.md)
-
-### Trade Radar IR — B2B Market Intelligence Automation
-A source-agnostic pipeline for collecting, normalizing, deduplicating, and scoring industrial trade opportunities from public or authorized sources.
-
-**My role:** Product scoping, workflow design, source validation, parser/quality gates, pilot design, and operational monitoring.
-
-[View Case Study](case-studies/trade-radar.md)
-
-### Crypto Early Signal Lab — Automated Research & Data Pipeline
-A research-only Python pipeline for fresh-market discovery, safety/quality gates, structured scoring, Telegram delivery, forward outcome tracking, and SQL-based analysis.
-
-**My role:** Research/product workflow design, validation rules, automation, auditability, data-quality gates, and scheduled operations.
-
-[View Case Study](case-studies/crypto-early-signal-lab.md)
-
-### Market Channel Engine — Monitoring & Publishing Automation
-An evidence-driven market-analysis and Telegram publishing pipeline with deterministic scoring, provider failover, deduplication, publication-state tracking, and independent heartbeat monitoring.
-
-**My role:** Product scope, reliability rules, failover design, publication controls, and infrastructure-pilot validation.
-
-[View Case Study](case-studies/market-channel-engine.md)
-
-### FrameGard Bot — Telegram AI Image Workflow
-A serverless Telegram AI image workflow combining webhooks, provider routing, user credits, configurable packages, admin controls, Redis-backed state, and hybrid automated/manual fulfillment.
-
-**My role:** Product flow, business rules, provider integration, credit/package operations, admin requirements, and deployment configuration.
-
-[View Case Study](case-studies/framegard-bot.md)
-
-## Positioning
-
-I am not presenting myself as a long-tenured senior software engineer. My background is primarily in **operations, product, innovation, and business incubation**, with an increasingly hands-on technical delivery track.
-
-The value I bring is the combination of:
-
-- translating business and operational problems into implementable systems,
-- working directly with modern web, automation, AI, database, and API stacks,
-- defining validation and failure behavior rather than relying only on happy-path demos,
-- coordinating pilots, releases, and operational stabilization,
-- communicating across business and technical contexts.
-
-This makes the portfolio particularly relevant to roles and projects such as **Technical Implementation, AI Automation, Product Operations, AI Product Operations, Solutions/Integrations, Workflow Reliability, Technical Operations, Business Process Automation, Client Delivery, and applied AI implementation**.
-
-## About Me
-
-I have worked in business incubation and innovation management since 2010 and have served as a Business Incubator Manager since 2013.
-
-My background includes supporting startup teams, product commercialization, innovation programmes, training, technology-development initiatives, and operational improvement. My current focus is on applying that experience to AI-enabled automation, technical implementation, digital products, and remote international work.
-
-## Portfolio Note
-
-These case studies are intentionally sanitized. Proprietary source code, credentials, customer or personal data, internal documents, production secrets, private repositories, and confidential organizational information are not published. Technical maturity is described conservatively: deterministic tests, pilot evidence, and production evidence are kept distinct where appropriate.
+*Portfolio refreshed: 5 December 2026.*

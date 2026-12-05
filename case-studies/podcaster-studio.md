@@ -1,11 +1,11 @@
-# Podcaster Studio — Persian-First AI Podcast Creation Platform
+# Pechva (Podcaster Studio) — AI Podcast Production SaaS
 
-> **Project type:** Independent AI product · **Stage:** Private development / controlled pilot preparation · **Public release:** Not launched  
+> **Project type:** Independent AI product · **Stage:** Hosted beta / controlled rollout · **Product:** [pechva.ir](https://pechva.ir)  
 > **Focus:** AI workflow design, grounded content generation, multi-speaker TTS, reliability engineering, product UX, and quality validation
 
 ## Overview
 
-**Podcaster Studio** (استودیو پادکستر) is a Persian-first web product for turning a topic, a supplied article, or a research brief into an editable podcast script and, when approved, a narrated MP3. The product is designed for creators, small organizations, educators, and teams that need a structured publishing workflow rather than a one-click, unchecked AI audio demo.
+**Pechva** (پچوا) is a Persian-first web product for turning a topic, a supplied article, or a research brief into an editable podcast script and, when approved, a narrated MP3. The product is designed for creators, small organizations, educators, and teams that need a structured publishing workflow rather than a one-click, unchecked AI audio demo.
 
 The implementation is maintained in a **separate private repository**. This public case study documents the product and the engineering decisions without publishing source code, internal provider configuration, user data, or private test media.
 
@@ -40,7 +40,7 @@ The approved interface uses a **responsive five-stage cinematic accordion** with
 4. An editable generated script with approval, revision, and review-history actions.
 5. A controlled audio-generation job and MP3 preview/download experience.
 
-Additional product features include opt-in closing lines, sponsor copy, contextual voice recommendations, Persian voice aliases, and role-aware account/admin workflows. These are product capabilities in the **development source**, not a claim that a publicly accessible service is live.
+Additional product features include opt-in closing lines, sponsor copy, contextual voice recommendations, Persian voice aliases, and role-aware account/admin workflows. This is a historical interface baseline; subsequent beta releases have evolved the workspace and operational controls. Feature availability is governed by rollout and validation.
 
 ## Architecture Snapshot
 
@@ -69,8 +69,8 @@ The architecture separates **research**, **script generation**, **human approval
 
 - **Backend:** Node.js, JavaScript ES modules, TypeScript engine modules built with esbuild.
 - **Frontend:** responsive HTML/CSS/JavaScript with a Persian RTL experience.
-- **AI:** Gemini-based writing/research paths, configurable alternative text-writer adapters, and Google TTS for the audio path.
-- **Data and identity:** SMS OTP integration design, pilot SQLite persistence, and a PostgreSQL migration path.
+- **AI:** Configurable multi-provider LLM and TTS integrations, including DeepSeek-based script writing and Gemini-based speech synthesis. Research and alternative provider paths are subject to availability and rollout controls.
+- **Data and identity:** SMS OTP and persistent SQLite application data.
 - **Audio:** multi-speaker segment packing, MP3 assembly, gentle music mixing, peak-aware leveling, duration checks, and resumable segment checkpoints.
 - **Delivery quality:** Node.js automated tests, local HTTP smoke tests, synthetic end-to-end tests, offline audio diagnostics, and documented release gates.
 
@@ -90,7 +90,7 @@ Duplicate audio-render requests use idempotent jobs. Completed segments can be c
 ### Privacy and operational boundaries
 Credentials and private evaluation media remain out of Git. Sensitive source fetching is gated pending network-level SSRF safeguards. The private source is kept separate from other product deployments and production environments.
 
-## Evidence and Validation (as of 31 October 2026)
+## Historical Validation Baseline (31 October 2026)
 
 | Evidence level | What was checked | What it does **not** prove |
 | --- | --- | --- |
@@ -99,7 +99,13 @@ Credentials and private evaluation media remain out of Git. Sensitive source fet
 | Offline capacity matrix | 32/32 synthetic duration / content combinations fit the modeled 12-segment ceiling after an experimental packing change | Actual 10–15-minute provider synthesis or natural prosody |
 | Real, limited Free Tier pilots | Short Persian voice samples and a real five-minute **writer-only** script; selected listening samples received product-owner feedback of **4/5** | A full five-minute real-provider script-to-MP3 order, every voice pairing, or commercial launch readiness |
 
-**Current gate:** No production launch, active checkout, or paid customer onboarding is claimed. A full five-minute provider-backed end-to-end acceptance test, longer-form audio continuity, provider quota checks, and security/release review remain necessary.
+## Subsequent Beta Progress
+
+The product has since moved from local validation to a hosted beta. Later repository release records describe persistent application storage, a private episode library, controlled audio workers, quota enforcement, administrative operational dashboards and provider-cost controls. Technical publishing-feed validation and research-queue experiments have also been conducted under limited rollout conditions.
+
+A documented November release recorded 756 passing local automated tests, no failures and four skipped checks; later technical releases expanded regression coverage. These are dated test results, not current production service-level guarantees. The source repository remains private, and the screenshots above depict an earlier approved design.
+
+Commercial payment availability, general publishing, paid research, voice-replica availability and current production flags are not independently certified by this public case study. The hosted product and commercial launch readiness are distinct.
 
 ## My Contribution
 

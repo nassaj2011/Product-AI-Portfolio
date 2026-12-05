@@ -1,8 +1,10 @@
-# Meydano — Sports Booking & Venue Operations Platform
+# Meydano — Intelligent Sports Venue Management & Business Intelligence Platform
+
+**Product:** [meydano.ir](https://meydano.ir) · **Stage:** Operational platform with controlled pilot history; advanced intelligence capabilities are evolving.
 
 ## Overview
 
-Meydano is a production web platform for sports-venue booking and venue operations. The platform supports multiple operational roles, reservation workflows, payments, wallet/refund logic, discounting, and pilot-based rollout.
+Meydano is a sports technology platform combining venue management, scheduling, reservations, financial operations and emerging data-driven decision support. It is evolving beyond booking software toward an integrated management system that helps operators understand customer behavior, assess resource usage and make better operational and commercial decisions.
 
 ## Problem
 
@@ -44,6 +46,31 @@ Core product capabilities include:
 - operational controls for venue managers,
 - health and readiness monitoring,
 - pilot monitoring with explicit stop/go criteria.
+
+## Management Intelligence & Smart Insights
+
+The management analytics and Smart Insights development includes:
+
+- role-scoped dashboards, period comparisons and per-court performance analysis;
+- observed booking heatmaps and time-band patterns;
+- repeat-booker and customer-return aggregates, with privacy thresholds;
+- cancellation, late-cancellation and recorded no-show analysis;
+- identification of defined slots without a current confirmed booking, as a prompt for manager investigation;
+- evidence-readiness checks and a review queue for eligible human-approved management proposals.
+
+The intelligence layer uses explicit rules and observed operational data. It distinguishes actual booking records from historical sellable capacity, latent demand and physical attendance. Insufficient evidence blocks unsupported occupancy ratios and commercial recommendations. Advanced features are subject to feature gates and validation; their presence in source code does not establish live availability or independently measured business impact.
+
+```mermaid
+flowchart LR
+  B[Booking and operations records] --> A[Role-scoped aggregates]
+  A --> V[Evidence and privacy checks]
+  V --> D[BI dashboards and observed patterns]
+  V --> R[Eligible management proposals]
+  R --> H[Human review]
+  V --> M[Insufficient evidence: withhold recommendation]
+```
+
+**Future direction:** verified historical utilization, demand forecasting, pricing simulation and campaign impact assessment. These are not represented as fully operational AI predictions or autonomous price optimization.
 
 ## Technology
 
